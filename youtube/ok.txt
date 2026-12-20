@@ -1,0 +1,35 @@
+bag of words is nothing it's just a way to convert txt into numbers using word presence
+
+tf-idf -> better alternative of bag of words, it gives more importance to rare words
+
+what is machine leaarning here ?
+
+ans-> we show the computer pattern and it learns the pattern
+
+
+   the chatbot learns -> these words usually mean greeting
+
+neural network -> a nn is a pattern-matching machine
+
+            it learns->
+                 1.)which words
+                 2.)point to which intent
+
+
+input and output ->
+                input -> bag of words vector , example [1,0,1,0]
+                output -> will be intent probability , e'g -> greetign ->0.85 , help -> 0.05
+
+traing and prediction ->
+            like teaching a child first , then asking questions
+
+libraries ->
+
+        numpy, -> numbers
+        nltk -> text processing
+        ,tensorflow -> nn
+        ,sckit-learn ->  label encoding
+
+
+
+
