@@ -66,7 +66,7 @@ with open("chatbot_model.pkl" ,"wb") as file : # "wb" means write binary. It's t
     pickle.dump(model,file) #dumping it keeps it on disk
 
 with open("label_encoder.pkl" ,"wb") as file:
-    pickle.dump(encoded,file)
+    pickle.dump(len,file)
 
 
 
