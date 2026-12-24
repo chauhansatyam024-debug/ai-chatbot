@@ -16,6 +16,28 @@ neural network -> a nn is a pattern-matching machine
                  2.)point to which intent
 
 
+
+tf-idf
+
+
+            1.)tf -> term frequency , how often the word qpperars in sentence , more apperance more weight
+            2.)idf -> inverse document frequency , how rare the word is across all sentences , commom words get a low weight , rare words get a high weight
+
+                    tf-idf = tf * idf
+
+logistic regression -> is not just for numbers , it's widely used for classification
+            whart it does ->
+             1.) takes numberical input (tf-idf)
+             2.) chosses the highest probability
+             3.) calculates probability for each intent
+
+             it is->
+                    1.) fast,reliable,explainable
+
+
+
+
+
 input and output ->
                 input -> bag of words vector , example [1,0,1,0]
                 output -> will be intent probability , e'g -> greetign ->0.85 , help -> 0.05
@@ -31,5 +53,8 @@ libraries ->
         ,sckit-learn ->  label encoding
 
 
+fit - learn
+transform - convert data into numbers using what was learned
+fit_transform - does both in the same data
 
 
